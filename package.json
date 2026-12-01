@@ -1,0 +1,38 @@
+{
+  "name": "neon-royale",
+  "productName": "CASINO",
+  "description": "CASINO — original virtual-Coins play platform",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.12.0" },
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently --kill-others \"vite\" \"wait-on http://localhost:5173 && electron electron/main.cjs --dev\"",
+    "build": "tsc -b && vite build",
+    "start": "electron electron/main.cjs",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.cjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^5.2.0",
+    "concurrently": "^9.2.5",
+    "electron": "45.5.0",
+    "typescript": "~5.7.2",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "wait-on": "^8.0.1"
+  }
+}

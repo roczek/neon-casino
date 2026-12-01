@@ -1,0 +1,54 @@
+/* Dedicated, overflow-safe game rooms; all fonts are bundled locally. */
+.game-modal.modal-plinko,.game-modal.modal-mines,.game-modal.modal-roulette{width:min(1500px,96vw);max-width:1500px}
+.modal-plinko .game-stage[aria-busy=true],.modal-mines .game-stage[aria-busy=true]{pointer-events:auto;opacity:1}
+.plinko-live,.mines-live{font-family:'DM Sans',sans-serif;color:#d6e7d7;min-width:0;background:#173d35;padding:clamp(12px,2vw,28px)}
+.plinko-live header,.mines-live header{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
+.plinko-live h3,.mines-live h3{font:700 clamp(25px,3vw,42px)/1.1 'Barlow Condensed',sans-serif;margin:8px 0}
+.plinko-live header>span{font-size:12px}
+.plinko-layout,.mines-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,300px);gap:24px;align-items:start}
+.plinko-arena{min-width:0;background:radial-gradient(ellipse at top,#285847,#102f2a);padding:12px;border:1px solid #537760;border-radius:12px}
+.plinko-arena svg{display:block;width:100%;height:auto;overflow:visible}
+.landing-indices{display:grid;gap:2px;font:500 clamp(8px,1.1vw,13px) 'DM Mono',monospace;text-align:center;color:#c6dbb6}
+.landing-indices span{min-width:0}
+.plinko-payout-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:6px;margin:18px 0 10px}
+.plinko-payout-grid>div{min-width:0;display:grid;place-items:center;gap:4px;background:#37614b;border:1px solid #72936a;border-radius:6px;padding:8px 3px;color:#edf4ce}
+.plinko-payout-grid small{font:400 10px 'DM Mono',monospace;color:#bdd0a6}
+.plinko-payout-grid strong{font:700 clamp(17px,1.9vw,24px)/1.1 'Barlow Condensed',sans-serif;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.plinko-payout-grid .landed{background:#dbc17a;color:#203a2a;outline:2px solid #f3dfa0}
+.plinko-payout-grid .landed small{color:#3a502b}
+.plinko-controls,.mines-layout aside{display:flex;flex-direction:column;gap:14px;min-width:0}
+.plinko-controls label,.mines-live label{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.plinko-live select,.plinko-live input,.mines-live select{min-width:0;width:100%;padding:10px;background:#f0f4df;color:#1b3d2b;border:1px solid #8bab79;border-radius:4px;font:500 14px 'DM Sans',sans-serif}
+.plinko-live button,.mines-live button{white-space:normal;overflow-wrap:anywhere}
+.auto-actions{display:flex;gap:6px;flex-wrap:wrap}
+.auto-actions button{flex:1;padding:10px 7px;border:1px solid #8da880;background:#2a5947;color:#e0eed1}
+.auto-status,.mines-result{padding:14px;border:1px solid #719371;margin-top:16px;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.room-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
+.room-metrics>div{min-width:0;border-bottom:1px solid #638367;padding:10px}
+.room-metrics dt{font-size:11px;color:#a3c1a1}
+.room-metrics dd{font:600 clamp(16px,2vw,24px)/1.5 'Barlow Condensed',sans-serif;margin:7px 0 0;overflow-wrap:anywhere}
+.drop-history summary{cursor:pointer;font-size:13px;padding:12px 0}
+.drop-history ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;padding:0;list-style:none;font-size:12px}
+.mines-live-grid{display:grid;width:100%;max-width:620px;justify-self:center;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(5px,1.3vw,16px);padding:clamp(8px,2vw,24px);border:1px solid #63846b;border-radius:12px;background:#102f29}
+.mines-live-grid button{aspect-ratio:1;display:grid;place-items:center;min-width:0;border:1px solid #63846b;border-radius:8px;background:linear-gradient(145deg,#386551,#244837);color:#b9d0b0;font:600 clamp(14px,2vw,24px) 'DM Mono',monospace;transition:transform .15s,background .15s}
+.mines-live-grid button:hover:not(:disabled){transform:translateY(-3px);background:#497b5b}
+.mines-live-grid button.safe-cell{background:#3c8b69;color:#ebffd1;animation:cell-reveal .25s ease-out}
+.mines-live-grid button.mine-cell{background:#70414b;color:#ffe0ca}
+.mines-live-grid button.hit-cell{outline:3px solid #edb597}
+.mines-live-grid svg{width:45%;height:45%}
+.mines-result.result-cashout{background:#346e50;border-color:#bad88b;animation:cell-reveal .25s ease-out}
+.mines-result.result-lost{background:#603d45;border-color:#c98c99}
+@keyframes cell-reveal{from{transform:scale(.8)}to{transform:scale(1)}}
+.roulette-v2 .roulette-checkout label{display:flex;gap:8px;flex-direction:column;font-size:11px}
+.roulette-v2 .roulette-checkout select{background:#e5ecda;color:#214533;padding:8px;border:1px solid #7e9c76;max-width:190px}
+.roulette-v2 .roulette-checkout{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px;position:sticky;bottom:0;z-index:8;background:#173d35;border-top:1px solid #7c9873}
+.roulette-v2 .roulette-checkout>strong{margin-right:auto;font:600 21px 'Barlow Condensed',sans-serif}
+.roulette-v2 .roulette-checkout>span{font-size:13px}
+.roulette-v2 .placed-chip{width:auto;min-width:30px;max-width:85px;height:auto;min-height:27px;padding:6px 4px;font:600 9px/1.3 'DM Sans',sans-serif;border-radius:12px;white-space:normal;overflow-wrap:anywhere;pointer-events:none}
+.roulette-v2 .roulette-cloth{width:100%;max-width:none}
+.stake-presets button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.stake-panel>label{flex-wrap:wrap;gap:6px}
+.stake-panel>label>span{overflow-wrap:anywhere}
+.balance strong,.profile-balance strong{overflow-wrap:anywhere}
+@media(max-width:760px){.plinko-layout,.mines-layout{grid-template-columns:minmax(0,1fr)}.game-modal.modal-plinko,.game-modal.modal-mines,.game-modal.modal-roulette{width:calc(100vw - 12px);max-width:calc(100vw - 12px);padding:12px}.plinko-live,.mines-live{padding:10px}.plinko-arena{padding:5px}.plinko-payout-grid{grid-template-columns:repeat(auto-fit,minmax(49px,1fr));gap:5px}.plinko-payout-grid strong{font-size:20px}.plinko-controls .stake-editor{flex-wrap:wrap}.roulette-chip-rail{font-size:12px}.roulette-v2 .placed-chip{font-size:8px;max-width:58px;padding:4px 3px}.plinko-live .room-help,.mines-live .room-help{font-size:11px;line-height:1.8}.room-metrics{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}}
+@media(prefers-reduced-motion:reduce){.mines-live *,.plinko-live *{animation:none!important;transition:none!important}}

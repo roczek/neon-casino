@@ -1,0 +1,8 @@
+/* Bundled, unmodified SIL OFL 1.1 fonts; notices in /FONT-LICENSES.txt. */
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url('./barlow-condensed-500.ttf') format('truetype')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url('./barlow-condensed-600.ttf') format('truetype')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url('./barlow-condensed-700.ttf') format('truetype')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url('./barlow-condensed-800.ttf') format('truetype')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url('./dm-mono-400.ttf') format('truetype')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url('./dm-mono-500.ttf') format('truetype')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:100 1000;font-display:swap;src:url('./dm-sans-variable.ttf') format('truetype')}
